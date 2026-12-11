@@ -1,6 +1,21 @@
 # Adventure64
 A game inspired by Atari's Adventure for the Commodore 64.
 
+## To load
+
+```
+LOAD"ADVENTURE",8,1
+```
+
+OR:
+
+```
+LOAD"*",8,1
+```
+
+FOLLOWED BY:
+
+```RUN```
 
 ## AI Disclosure
 
