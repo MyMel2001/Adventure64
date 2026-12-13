@@ -1,6 +1,8 @@
 # Adventure64
 A game inspired by Atari's Adventure for the Commodore 64.
 
+Note that this new LICENSE file change is hereby retroactively applied to any new project using this work.
+
 ## To load
 
 ```
